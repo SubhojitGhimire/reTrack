@@ -9,6 +9,8 @@ A professional, dark-themed GUI tool for managing video tracks (Audio & Subtitle
 
 ## Screenshots
 
+<img width="1919" height="1079" alt="reTrack-Preview" src="https://github.com/user-attachments/assets/c240fedb-1d65-4deb-9598-12b294ef9593" />
+
 ## Features
 
 1. **Lossless Stream Management:**
