@@ -52,4 +52,4 @@ python3.10 -u main.py
 
 <h1></h1>
 
-**This README.md file has been improved for overall readability (grammar, sentence structure, and organization) using AI tools.
+**This README.md file has been improved for overall readability (grammar, sentence structure, and organization) using AI tools.*
